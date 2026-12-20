@@ -9,7 +9,7 @@ Welcome to my GitHub profile!
 I create cinematic videos, YouTube Shorts, Reels, and digital content focused on storytelling and audience engagement.
 
 ## 🎥 My YouTube Channel:
-100K+ subscribers & 14M+ views creating cinematic and engaging video content.
+120K+ subscribers & 22M+ views creating cinematic and engaging video content.
 
 ## 🎬 Focus Areas:
 - Cinematic Video Editing  
